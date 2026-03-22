@@ -1,0 +1,14 @@
+D:\Documentos\DeterminadorDePlabrasAnagramas\bin\Debug\net10.0\DeterminadorDePlabrasAnagramas.exe
+D:\Documentos\DeterminadorDePlabrasAnagramas\bin\Debug\net10.0\DeterminadorDePlabrasAnagramas.deps.json
+D:\Documentos\DeterminadorDePlabrasAnagramas\bin\Debug\net10.0\DeterminadorDePlabrasAnagramas.runtimeconfig.json
+D:\Documentos\DeterminadorDePlabrasAnagramas\bin\Debug\net10.0\DeterminadorDePlabrasAnagramas.dll
+D:\Documentos\DeterminadorDePlabrasAnagramas\bin\Debug\net10.0\DeterminadorDePlabrasAnagramas.pdb
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\DeterminadorDePlabrasAnagramas.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\DeterminadorDePlabrasAnagramas.AssemblyInfoInputs.cache
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\DeterminadorDePlabrasAnagramas.AssemblyInfo.cs
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\DeterminadorDePlabrasAnagramas.csproj.CoreCompileInputs.cache
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\DeterminadorDePlabrasAnagramas.dll
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\refint\DeterminadorDePlabrasAnagramas.dll
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\DeterminadorDePlabrasAnagramas.pdb
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\DeterminadorDePlabrasAnagramas.genruntimeconfig.cache
+D:\Documentos\DeterminadorDePlabrasAnagramas\obj\Debug\net10.0\ref\DeterminadorDePlabrasAnagramas.dll
