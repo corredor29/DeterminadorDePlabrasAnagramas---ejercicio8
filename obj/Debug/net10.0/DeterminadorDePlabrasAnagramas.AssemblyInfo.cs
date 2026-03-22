@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DeterminadorDePlabrasAnagramas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4319d740f8e94fef98ec548b362b46d1e49d30d8")]
 [assembly: System.Reflection.AssemblyProductAttribute("DeterminadorDePlabrasAnagramas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DeterminadorDePlabrasAnagramas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
